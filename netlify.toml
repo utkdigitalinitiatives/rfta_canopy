@@ -1,3 +1,8 @@
+# Temporary redirect-only deploy; remove this block when the Gatsby build is restored.
+[build]
+    command = "mkdir -p redirect-public && echo 'Redirecting...' > redirect-public/index.html"
+    publish = "redirect-public"
+
 [[redirects]]
     from = "/*"
     to = "https://digital.lib.utk.edu/rfta"
